@@ -1,6 +1,6 @@
 Welcome to the Model-T wiki! This is the place to learn more about the software and how to build, modify and debug it. 
 
-If you can't find what you are looking for here head over to our [**Forum**](http://discourse.brewbit.com/) and drop us a line and either us or a fellow BrewBiter will help you out!
+If you can't find what you are looking for here head over to our [**Forum**](http://discourse.brewbit.com/) and drop us a line and either us or a fellow user will help you out!
 
 [Model-T Schematics, BOMs and Trace Layouts] (https://github.com/brewbit/model-t/wiki/Model-T-Schematics,-BOMs-and-Trace-Layouts)
 
