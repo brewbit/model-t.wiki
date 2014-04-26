@@ -1,10 +1,10 @@
 ### Eclipse Install
 
-1. Download & install Java JDK http://www.oracle.com/technetwork/java/javase/downloads/index-jsp-138363.html
-2. Download Eclipse from http://www.eclipse.org
+1. [Download & install Java JDK](http://www.oracle.com/technetwork/java/javase/downloads/index-jsp-138363.html)
+2. [Download Eclipse from](http://www.eclipse.org)
 3. Extract and copy it to Program Files/Eclipse
 4. Create a shortcut on your desktop to Eclipse
-5. Install CDT http://www.eclipse.org/cdt/
+5. [Install CDT](http://www.eclipse.org/cdt/)
 
 ### Software Tools
 
@@ -49,10 +49,10 @@ Download and install the following while also adding them to your [PATH](http://
 	* `sudo apt-get install python-protobuf`	
 	* `sudo apt-get install libprotobuf-dev`
 3. OpenOCD 0.8.0 
-	* [Compile and install][https://sourceforge.net/projects/openocd/files/openocd/]
+	* [Compile and install](https://sourceforge.net/projects/openocd/files/openocd/)
 	* In order to use with jlink:
-	** `sudo apt-get install libusb-1.0.0-dev`
-	** `./configure --enable-jlink`
+	    * `sudo apt-get install libusb-1.0.0-dev`
+	    * `./configure --enable-jlink`
 4. Install drivers for J-Link and buspirate (from model-t directory):
 	* `sudo groupadd usbusers`
 	* `sudo usermod -a -G usbusers <your username>`
@@ -63,8 +63,8 @@ Download and install the following while also adding them to your [PATH](http://
 ## Dependencies
 
 * [ChibiOS/RT](https://github.com/brewbit/ChibiOS-RT/branches/stable_2.4.x)
-* [nanopb](http://koti.kapsi.fi/~jpa/nanopb/download/nanopb-0.2.4.tar.gz)
 * [protobufs](https://github.com/brewbit/brewbit-protobuf-messages)
+* [nanopb](http://koti.kapsi.fi/~jpa/nanopb/download/nanopb-0.2.4.tar.gz)
 
 * Download and extract all dependencies along side the Model-T sources. Your source tree should look like:
 ```
