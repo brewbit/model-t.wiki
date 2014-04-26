@@ -1,4 +1,4 @@
-Welcome to the model-t wiki! This is the place to learn more about the software and how to build, modify and debug it. 
+Welcome to the Model-T wiki! This is the place to learn more about the software and how to build, modify and debug it. 
 
 If you can't find what you are looking for here head over to our [**Forum**](http://discourse.brewbit.com/) and drop us a line and either us or a fellow BrewBiter will help you out!
 
