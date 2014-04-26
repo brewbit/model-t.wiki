@@ -1,1 +1,1 @@
-Welcome to the model-t wiki!
+Welcome to the model-t wiki! This is the place to learn more about the software and how to modify and debug it.
