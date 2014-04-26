@@ -4,6 +4,8 @@ If you can't find what you are looking for here head over to our [**Forum**](htt
 
 [Model-T Schematics, BOMs and Trace Layouts] (https://github.com/brewbit/model-t/wiki/Model-T-Schematics,-BOMs-and-Trace-Layouts)
 
+[Model-T Datasheets](https://github.com/brewbit/model-t/wiki/Model-T-Datasheets)
+
 [Model-T Programming Environment Setup](https://github.com/brewbit/model-t/wiki/Programming-Environment-Setup)
 
 [Building and Downloading Firmware](https://github.com/brewbit/model-t/wiki/Building-and-Downloading-Firmware)
