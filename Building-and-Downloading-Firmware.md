@@ -1,4 +1,6 @@
-Build / Load Model-T Firmware from Eclipse
+In order to download firmware to your Model-T you will need to refer our [JTAG loading page](https://github.com/brewbit/model-t/wiki/Loading-Firmware-via-JTAG).
+
+**Build / Load Model-T Firmware from Eclipse**
 * Open Make Target dialog
 * Select model-t drop down
 
@@ -16,5 +18,5 @@ Targets:
 * download_bootloader 
     * builds only the bootloader and downloads to the model-t via JTAG (only need to do once)
 
-Build / Load Model-T Firmware via Command Line
+**Build / Load Model-T Firmware via Command Line**
 * Run `make` to build the software and pass it one of the targets defined above:
