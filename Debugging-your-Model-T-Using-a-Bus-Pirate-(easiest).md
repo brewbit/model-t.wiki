@@ -30,7 +30,8 @@ Once your terminal program is configured open the port
 * Set the Stop bits to 1 by typing `1` and pressing enter
 * Set the Recieve polarity to Idle 1 by typing `1` and pressing enter
 * Set the output type to Normal by typing `2` and pressing enter
-You will now be dropped to a prompt that says “UART” at this prompt you will type the following commands after each one hit enter in order to enable serial relay mode on the bus pirate.
+
+You will now be dropped to a prompt that says “UART”. At this prompt you will type the following commands hitting enter after each one in order to enable serial relay mode on the bus pirate.
 * `(1)`
 * `y`
 
