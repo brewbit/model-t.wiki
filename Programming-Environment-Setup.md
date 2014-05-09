@@ -1,39 +1,13 @@
-### Eclipse Install
-
-1. [Download & install Java JDK](http://www.oracle.com/technetwork/java/javase/downloads/index-jsp-138363.html)
-2. [Download Eclipse from](http://www.eclipse.org)
-3. Extract and copy it to Program Files/Eclipse
-4. Create a shortcut on your desktop to Eclipse
-5. [Install CDT](http://www.eclipse.org/cdt/)
-
-### Software Tools
-
-Download and install the following while also adding them to your [PATH](http://publib.boulder.ibm.com/iseries/v5r2/ic2924/books/5445775168.htm):
-
 #### Linux (Ubuntu)
 
-1. GNU Tools for ARM Embedded Processors
-  * `sudo apt-add-repository ppa:terry.guo/gcc-arm-embedded`
-  * `sudo apt-get update`
-  * `sudo apt-get install gcc-arm-none-eabi`
-2. Python Items
-  * Pystache
-    * `sudo apt-get install pystache`
-  * Pygame
-    * [Compile and install](http://www.pygame.org/wiki/CompileUbuntu)
-  * Protobufs
-    * `sudo apt-get install python-protobuf`	
-    * `sudo apt-get install libprotobuf-dev`
-3. OpenOCD 0.8.0 
-  * [Compile and install](https://sourceforge.net/projects/openocd/files/openocd/)
-  * In order to use with jlink:
-    * `sudo apt-get install libusb-1.0.0-dev`
-    * `./configure --enable-jlink`
-4. Install drivers for J-Link and buspirate (from model-t directory):
-  * `sudo groupadd usbusers`
-  * `sudo usermod -a -G usbusers <your username>`
-  * `sudo cp scripts/40-persistent-usb.rules /etc/udev/rules.d`
-  * `sudo udevadm control --reload-rules`
+Install toolchain:
+```
+sudo apt-add-repository ppa:terry.guo/gcc-arm-embedded
+sudo apt-get update
+sudo apt-get install gcc-arm-none-eabi pystache libprotobuf-dev python-protobuf
+```
+[Install Pygame 1.9.2 (from source for now)](http://www.pygame.org/wiki/CompileUbuntu)
+
 #### Windows
 
 1. [GNU Tools for ARM Embedded Processors](https://launchpad.net/gcc-arm-embedded/+download) latest version
@@ -47,6 +21,12 @@ Download and install the following while also adding them to your [PATH](http://
   * Google protobufs (libprotobuf-devel)
 4. [OpenOCD](https://s3.amazonaws.com/uploads.hipchat.com/49452/333814/DhJFwW8L6t0xG3d/openocd-0.8.0.zip)
 5. [Zadig](http://zadig.akeo.ie/)
+6. Install Eclipse (optional)
+  * [Download & install Java JDK](http://www.oracle.com/technetwork/java/javase/downloads/index-jsp-138363.html)
+  * [Download Eclipse from](http://www.eclipse.org)
+  * Extract and copy it to Program Files/Eclipse
+  * Create a shortcut on your desktop to Eclipse
+  * [Install CDT](http://www.eclipse.org/cdt/)
 
 #### OS X
 
