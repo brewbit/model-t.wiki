@@ -20,7 +20,9 @@ Use either of the following two JTAG programmers (or any other JTAG programmer s
 
 ### Windows
 
-Connect the JTAG programmer to your computer. When Windows asks for drivers to be installed, cancel out of the dialog and do not install any recommended drivers. Run [Zadig](http://www.google.com/url?q=http%3A%2F%2Fzadig.akeo.ie%2F&sa=D&sntz=1&usg=AFQjCNFE0aZpbu3mGpWNbyh7P4kM9qBoAQ), and select your programmer from the drop down, there may be 2 listed. Select `WinUSB` for the driver and install for both of your devices in the dropdown.
+1. Download [OpenOCD](https://s3.amazonaws.com/uploads.hipchat.com/49452/333814/DhJFwW8L6t0xG3d/openocd-0.8.0.zip), extract, and add to path
+2. Download [Zadig](http://zadig.akeo.ie/)
+3. Connect the JTAG programmer to your computer. When Windows asks for drivers to be installed, cancel out of the dialog and do not install any recommended drivers. Run [Zadig](http://www.google.com/url?q=http%3A%2F%2Fzadig.akeo.ie%2F&sa=D&sntz=1&usg=AFQjCNFE0aZpbu3mGpWNbyh7P4kM9qBoAQ), and select your programmer from the drop down, there may be 2 listed. Select `WinUSB` for the driver and install for both of your devices in the dropdown.
 
 ### Download
 
