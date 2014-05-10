@@ -30,10 +30,16 @@ sudo apt-get install gcc-arm-none-eabi pystache libprotobuf-dev python-protobuf
 1. [GNU Tools for ARM Embedded Processors](https://launchpad.net/gcc-arm-embedded/4.7/4.7-2013-q3-update/+download/gcc-arm-none-eabi-4_7-2013q3-20130916-mac.tar.bz2)
 2. Python Items
   * `brew install python && brew link python`
-  * `pip install pygame pystache`
+  * `brew install libpng SDL_image`
+  * `pip install hg+http://bitbucket.org/pygame/pygame`
+  * `pip install pystache`
   * `pip install pyprotobuf`
 3. Protobuf stuff
   * `brew install protobuf`
+
+If the build fails with an error about an image not being a Windows BMP then you need to troubleshoot getting pygame to use extended image formats.  This may require installing the PIL python package with `pip install PIL --allow-external PIL` and removing and re-adding pygame through pip so that it gets rebuilt.
+
+If the build fails with the error about not being able to import descriptor_pb2 then take a look at [this discussion on StackOverflow](http://stackoverflow.com/questions/1828379/why-do-i-see-cannot-import-name-descriptor-pb2-error-when-using-google-protoco), specifically the answer that discusses downloading the protobuf source and running the python setup build, test, and install to create the pb2.
 
 ## Dependencies
 
