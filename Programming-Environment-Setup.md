@@ -4,9 +4,9 @@ Install toolchain:
 ```
 sudo apt-add-repository ppa:terry.guo/gcc-arm-embedded
 sudo apt-get update
-sudo apt-get install gcc-arm-none-eabi python-pystache libprotobuf-dev python-protobuf
+sudo apt-get install gcc-arm-none-eabi python-pystache libprotobuf-dev python-protobuf protobuf-compiler freetype*
 ```
-[Install Pygame 1.9.2 (from source for now)](http://www.pygame.org/wiki/CompileUbuntu)
+[Install Pygame 1.9.2 (from source for now)](http://www.pygame.org/wiki/CompileUbuntu).  Note that ffmpeg is no longer widely available.  You can leave it out of the list of packages to install without problems since the model-t doesn't use this functionality.
 
 #### Windows
 
