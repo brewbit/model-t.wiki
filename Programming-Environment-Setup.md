@@ -4,7 +4,7 @@ Install toolchain:
 ```
 sudo apt-add-repository ppa:terry.guo/gcc-arm-embedded
 sudo apt-get update
-sudo apt-get install gcc-arm-none-eabi pystache libprotobuf-dev python-protobuf
+sudo apt-get install gcc-arm-none-eabi python-pystache libprotobuf-dev python-protobuf
 ```
 [Install Pygame 1.9.2 (from source for now)](http://www.pygame.org/wiki/CompileUbuntu)
 
