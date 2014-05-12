@@ -1,5 +1,5 @@
 ### Hardware
-In order to load the Model-T via JTAG, you will first need to solder a 5x2, 1mm pitch JTAG header to the controller board. [See wiki page for Schematics, BOMs and Tracelayout.](https://github.com/brewbit/model-t/wiki/Model-T-Schematics,-BOMs-and-Trace-Layouts).
+In order to load the Model-T via JTAG, you will first need to solder a [5x2, 1.27mm pitch JTAG header](http://www.digikey.com/product-detail/en/GRPB052VWVN-RC/S9015E-05-ND/1786455) to the controller board. [See wiki page for Schematics, BOMs and Tracelayout.](https://github.com/brewbit/model-t/wiki/Model-T-Schematics,-BOMs-and-Trace-Layouts).
 
 Use either of the following two JTAG programmers (or any other JTAG programmer supported by OpenOCD) and a [JTAG 20-10](http://www.google.com/url?q=http%3A%2F%2Fwww.digikey.com%2Fproduct-detail%2Fen%2FARM-JTAG-20-10%2F1188-1016-ND%2F3471401&sa=D&sntz=1&usg=AFQjCNHigrIouW4eEXn9kvwNsd24tzZ0Iw) adapter: 
 * [Olimex ARM-USB-TINY-H programmer](https://www.google.com/url?q=https%3A%2F%2Fwww.olimex.com%2FProducts%2FARM%2FJTAG%2FARM-USB-TINY-H%2F&sa=D&sntz=1&usg=AFQjCNGNjdJHqb-GwzHYF-kUyG39gzUgCA)
