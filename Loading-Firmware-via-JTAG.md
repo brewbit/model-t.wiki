@@ -8,13 +8,25 @@ Use either of the following two JTAG programmers (or any other JTAG programmer s
 ### Ubuntu
 
 1. Install OpenOCD 0.8.0 
-  * [Compile and install](https://sourceforge.net/projects/openocd/files/openocd/)
-  * In order to use with jlink:
-    * `sudo apt-get install libusb-1.0.0-dev`
-    * `./configure --enable-jlink`
-2. Install drivers for J-Link and buspirate (from model-t directory):
+  * [Download the OpenOCD 0.8.0 Source](https://sourceforge.net/projects/openocd/files/openocd/)
+  * Configure OpenOCD to one of the two programmers
+    * In order to use with the Olimex ARM-USB-TINY-H programmer:
+      * `sudo apt-get install libftdi-dev libftdi1`
+      * `./configure --enable-ftdi`
+    * In order to use with USB-MiniJTAG J-Link:
+      * `sudo apt-get install libusb-1.0.0-dev`
+      * `./configure --enable-jlink`
+    * In the unlikely event you have both programmers:
+      * `sudo apt-get install libftdi-dev libftdi1`
+      * `sudo apt-get install libusb-1.0.0-dev`
+      * `./configure --enable-jlink --enable-ftdi`
+  * Build the project with `make`
+  * Install the OpenOCD build you just completed with `sudo make install`
+
+2. Set up the permissions for the programmer and buspirate (from model-t directory):
   * `sudo groupadd usbusers`
   * `sudo usermod -a -G usbusers <your username>`
+  * `newgrp usbusers` (This is required because new groups don't take effect until you completely log out and back in.  You only need to do this until your first log out and log in)
   * `sudo cp scripts/40-persistent-usb.rules /etc/udev/rules.d`
   * `sudo udevadm control --reload-rules`
 
