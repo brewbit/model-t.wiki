@@ -5,6 +5,8 @@ Use either of the following two JTAG programmers (or any other JTAG programmer s
 * [Olimex ARM-USB-TINY-H programmer](https://www.google.com/url?q=https%3A%2F%2Fwww.olimex.com%2FProducts%2FARM%2FJTAG%2FARM-USB-TINY-H%2F&sa=D&sntz=1&usg=AFQjCNGNjdJHqb-GwzHYF-kUyG39gzUgCA)
 * [USB-MiniJTAG J-Link](http://www.google.com/url?q=http%3A%2F%2Fwww.hotmcu.com%2Fusbminijtag-jlink-jtagswd-debuggeremula%25E2%2580%258Btor-p-29.html%3FcPath%3D3_25&sa=D&sntz=1&usg=AFQjCNHqLpKS-g6GyY1MHbpAwlwSiz5HFQ)
 
+You'll need to have the Model-T open and powered on in order to program the device.
+
 ### Ubuntu
 
 1. Install OpenOCD 0.8.0 
