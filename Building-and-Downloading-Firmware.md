@@ -1,6 +1,6 @@
 In order to download firmware to your Model-T you will need to refer our [JTAG loading page](https://github.com/brewbit/model-t/wiki/Loading-Firmware-via-JTAG).
 
-If you are using the Olimex ARM-USB-TINY-H edit the Makefile in the model-t project and change line 8 to read: `JTAG ?= $(OLIMEX_JTAG)`.  This ensures that the scripts use the driver for the Olimex instead of the J-Link.
+If you are using the Olimex ARM-USB-TINY-H instead of the J-Link programmer you need to set your JTAG environment variable to "ftdi/olimex-arm-usb-tiny-h" with something like `export JTAG=ftdi/olimex-arm-usb-tiny-h`.  This ensures that the scripts use the driver for the Olimex instead of the J-Link.
 
 **Build / Load Model-T Firmware from Eclipse**
 * Open Make Target dialog
