@@ -1,6 +1,6 @@
 * At the top of the directory run the following in terminal:
 ```
-openocd -f interface/olimex-arm-usb-tiny-h.cfg      \
+openocd -f interface/jlink.cfg                      \
         -f target/stm32f2x.cfg                      \
         -f stm32f2x-setup.cfg                       \
         -c init                                     \
@@ -11,7 +11,7 @@ openocd -f interface/olimex-arm-usb-tiny-h.cfg      \
 
 * In another terminal run:
 ```
-arm-none-eabi-gdb.exe build/app_mt/app_mt.elf               \
+arm-none-eabi-gdb build/app_mt/app_mt.elf                   \
                       --eval-command "target remote:3333"   \
                       --eval-command "monitor poll"         \
                       --eval-command "monitor reset halt"
