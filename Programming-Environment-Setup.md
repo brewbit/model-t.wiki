@@ -10,6 +10,7 @@ Download the GNU ARM compiler package for your OS from https://launchpad.net/gcc
 [Install Pygame 1.9.2 (from source for now)](http://www.pygame.org/wiki/CompileUbuntu).  Note that ffmpeg is no longer widely available.  You can leave it out of the list of packages to install without problems since the model-t doesn't use this functionality.
 
 Optional: Install Eclipse
+
 1. Install Eclipse Kepler on your Ubuntu instance.  Solid instructions can be found at http://www.sysads.co.uk/2014/04/install-latest-eclipse-ide-ubuntu-14-04-13-10/.
 2. Launch Eclipse and select whatever workspace location you want.
 3. Go under Help->Eclipse Marketplace and search for and install "PyDev - Python IDE for Eclipse"
