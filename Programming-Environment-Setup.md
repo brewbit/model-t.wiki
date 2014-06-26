@@ -56,7 +56,7 @@ If the build fails with the error about not being able to import descriptor_pb2 
 
 ## Dependencies
 
-* [ChibiOS/RT](https://github.com/brewbit/ChibiOS-RT/branches/stable_2.4.x)
+* [ChibiOS/RT](https://github.com/brewbit/ChibiOS-RT/tree/stable_2.4.x)
 * [protobufs](https://github.com/brewbit/brewbit-protobuf-messages)
 * [nanopb](http://koti.kapsi.fi/~jpa/nanopb/download/nanopb-0.2.4.tar.gz)
 
