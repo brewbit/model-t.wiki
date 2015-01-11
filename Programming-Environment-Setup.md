@@ -2,7 +2,8 @@
 
 Install toolchain:
 ```
-sudo apt-get install python-pystache libprotobuf-dev python-protobuf protobuf-compiler freetype* screen
+sudo apt-get install python-pystache libprotobuf-dev python-protobuf 
+                     protobuf-compiler freetype* screen netcat
 ```
 
 Download the GNU ARM compiler package for your OS from https://launchpad.net/gcc-arm-embedded/4.7/4.7-2013-q3-update.  Unpack it with tar using something like `tar -xvf gcc-arm-none-eabi-*`.  You'll need to update your path to include the path to the /bin directory within that directory you just unpacked.
@@ -33,6 +34,7 @@ Optional: Install Eclipse
   * Google protobufs (libprotobuf-devel)
   * screen
   * procps
+  * netcat
 7. Eclipse (optional)
   * [Download & install Java JDK](http://www.oracle.com/technetwork/java/javase/downloads/index-jsp-138363.html)
   * [Download Eclipse from](http://www.eclipse.org)
