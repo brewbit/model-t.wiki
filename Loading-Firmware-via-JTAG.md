@@ -1,7 +1,8 @@
 ### Hardware
-In order to load the Model-T via JTAG, you will first need to solder a [5x2, 1.27mm pitch JTAG header](http://www.digikey.com/product-detail/en/GRPB052VWVN-RC/S9015E-05-ND/1786455) to the controller board. [See wiki page for Schematics, BOMs and Tracelayout.](https://github.com/brewbit/model-t/wiki/Model-T-Schematics,-BOMs-and-Trace-Layouts).
+In order to load and debug the Model-T via JTAG, you will need the following:
 
-* A JTAG programmer. We currently support the following JTAG programmers (although any programmer supported by OpenOCD could be used with some small makefile tweaks):
+* A [5x2 1.27mm pitch JTAG header](http://www.digikey.com/product-detail/en/GRPB052VWVN-RC/S9015E-05-ND/1786455) This will need to be soldered to the controller board [(schematics and layout)](https://github.com/brewbit/model-t/wiki/Model-T-Schematics,-BOMs-and-Trace-Layouts).
+* A JTAG programmer. We currently support the following (although any programmer supported by OpenOCD could be used with some small makefile tweaks):
   * [Olimex ARM-USB-TINY-H programmer](https://www.google.com/url?q=https%3A%2F%2Fwww.olimex.com%2FProducts%2FARM%2FJTAG%2FARM-USB-TINY-H%2F&sa=D&sntz=1&usg=AFQjCNGNjdJHqb-GwzHYF-kUyG39gzUgCA)
   * [USB-MiniJTAG J-Link](http://www.google.com/url?q=http%3A%2F%2Fwww.hotmcu.com%2Fusbminijtag-jlink-jtagswd-debuggeremula%25E2%2580%258Btor-p-29.html%3FcPath%3D3_25&sa=D&sntz=1&usg=AFQjCNHqLpKS-g6GyY1MHbpAwlwSiz5HFQ)
   * [ST-LINK/V2](http://www.st.com/web/catalog/tools/FM146/CL1984/SC724/SS1677/PF251168?sc=internet/evalboard/product/251168.jsp)
