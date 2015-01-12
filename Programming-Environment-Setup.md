@@ -33,8 +33,8 @@ Optional: Install Eclipse
   * Make (gcc)
   * Google protobufs (libprotobuf-devel)
   * screen
-  * procps
-  * netcat
+  * PGrep (procps)
+  * Netcat (nc)
 7. Eclipse (optional)
   * [Download & install Java JDK](http://www.oracle.com/technetwork/java/javase/downloads/index-jsp-138363.html)
   * [Download Eclipse from](http://www.eclipse.org)
