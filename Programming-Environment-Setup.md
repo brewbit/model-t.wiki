@@ -42,7 +42,7 @@ Optional: Install Eclipse
   * Extract and copy it to Program Files/Eclipse
   * Create a shortcut on your desktop to Eclipse
   * [Install CDT](http://www.eclipse.org/cdt/)
-  * [Install EGit)(http://eclipse.org/egit/)
+  * [Install EGit](http://eclipse.org/egit/)
 
 #### OS X
 
