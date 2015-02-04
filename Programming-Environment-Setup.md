@@ -63,7 +63,7 @@ If the build fails with the error about not being able to import descriptor_pb2 
 * [protobufs](https://github.com/brewbit/brewbit-protobuf-messages)
 * [nanopb](http://koti.kapsi.fi/~jpa/nanopb/download/nanopb-0.2.4.tar.gz)
 
-* Download and extract all dependencies along side the Model-T sources. Your source tree should look like:
+* Download and extract all dependencies along side the [Model-T sources](https://github.com/brewbit/model-t). Your source tree should look like:
 ```
 <MODEL_T_BUILD_DIR>
 |-- model-t
